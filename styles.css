@@ -1,0 +1,45 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+.container {
+  margin: 100px auto;
+  padding: 15px;
+  border: 1px solid blue;
+  width: 40%;
+}
+li {
+  width: 20%;
+  height: 60px;
+  list-style: none;
+  background-color: blue;
+  display: flex;
+  justify-content: space-between;
+  padding: 10px 5px;
+  color: white;
+  border-radius: 0.5rem;
+  align-items: center;
+}
+li span {
+  cursor: pointer;
+  background-color: white;
+  color: blue;
+  padding: 6px;
+  border-radius: 50%;
+}
+.top {
+  display: flex;
+  gap: 10px;
+  height: 200px;
+  flex-wrap: wrap;
+  overflow-y: scroll;
+}
+input {
+  width: 100%;
+  background: transparent;
+  border: none;
+  padding: 10px 5px;
+  margin-top: 150px;
+  outline: none;
+}
